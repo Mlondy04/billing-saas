@@ -1,0 +1,12 @@
+import { IsEmail, IsNotEmpty, IsUUID } from 'class-validator';
+
+export class CreateCustomerDto {
+  @IsNotEmpty()
+  name: string;
+
+  @IsEmail()
+  email: string;
+
+  @IsUUID()
+  tenantId: string;
+}
